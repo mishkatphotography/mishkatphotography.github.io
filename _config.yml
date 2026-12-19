@@ -31,8 +31,8 @@ business:
   country: "PK"
   latitude: ""                         # optional, e.g. 29.3956
   longitude: ""                        # optional, e.g. 71.6836
-  hours: "Mo-Su 10:00-21:00"           # change to your real hours
-  hours_display: "Every day, 10 am – 9 pm (event days by booking)"
+  hours: "Mo-Su 00:00-23:59"
+  hours_display: "Open 24 hours, 7 days a week"
   price_range: "Rs 25,000 – Rs 60,000"
   google_maps_url: ""                  # paste your Google Business Profile share link here once it's live
   google_review_url: ""                # paste your "Ask for reviews" link here once it's live
