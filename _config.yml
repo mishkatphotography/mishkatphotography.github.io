@@ -14,7 +14,7 @@ description: >-
 # ---- Website address --------------------------------------------------
 # If you use a custom domain (recommended), put it here, e.g. "https://mishkatphotography.com"
 # If you use the free GitHub address, put "https://YOUR-GITHUB-USERNAME.github.io"
-url: "https://mishkatphotography.github.io"   # change to your own domain once it is connected
+url: "https://mishkatphotography.com"
 baseurl: ""            # leave empty for a custom domain or a <username>.github.io repo
 
 # ---- Business details (keep EXACTLY the same as Google Business Profile) ----
