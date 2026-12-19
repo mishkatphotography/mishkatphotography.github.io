@@ -26,7 +26,8 @@
   {% if b.google_maps_url != "" %}"hasMap": {{ b.google_maps_url | jsonify }},{% endif %}
   "openingHours": {{ b.hours | jsonify }},
   "areaServed": [{% for a in site.data.areas %}{"@type": "City", "name": {{ a | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
-  "knowsAbout": ["Wedding photography", "Wedding videography", "Pre-wedding shoots", "Mehndi photography", "Barat photography", "Walima photography", "Family portraits", "Event photography"],
+  "slogan": "Woman-led wedding photography studio in Bahawalpur",
+  "knowsAbout": ["Female photographer", "Lady photographer", "Wedding photography", "Wedding videography", "Pre-wedding shoots", "Mehndi photography", "Barat photography", "Walima photography", "Family portraits", "Event photography"],
   "sameAs": [{{ b.instagram | jsonify }}{% if b.facebook != "" %}, {{ b.facebook | jsonify }}{% endif %}{% if b.tiktok != "" %}, {{ b.tiktok | jsonify }}{% endif %}{% if b.youtube != "" %}, {{ b.youtube | jsonify }}{% endif %}],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
