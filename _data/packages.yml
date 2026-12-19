@@ -1,0 +1,36 @@
+# Edit prices and inclusions here — the Packages section on every page updates automatically.
+- name: Basic
+  price: 25000
+  price_display: "Rs. 25,000"
+  best_for: "Nikkah, small mehndi or one-function coverage"
+  features:
+    - "3 hours event coverage"
+    - "Indoor couple & family shoot"
+    - "200 edited pictures, rest in RAW"
+    - "2 photographers"
+
+- name: Standard
+  price: 40000
+  price_display: "Rs. 40,000"
+  best_for: "Barat or walima with photo + video"
+  popular: true
+  features:
+    - "3 hours event coverage"
+    - "Indoor couple & family shoot"
+    - "200 edited pictures, rest in RAW"
+    - "2–3 minute event highlights film"
+    - "25–30 minute complete event video"
+    - "2 photographers + 1 videographer"
+
+- name: Premium
+  price: 60000
+  price_display: "Rs. 60,000"
+  best_for: "Couples who want the full story, printed"
+  features:
+    - "3 hours event coverage"
+    - "Indoor couple & family shoot"
+    - "200 edited pictures, rest in RAW"
+    - "10-page coffee table album"
+    - "2–3 minute event highlights film"
+    - "25–30 minute full event video"
+    - "2 photographers + 1 videographer"

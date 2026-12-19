@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<section class="page-hero{% if page.hero_image %} has-image{% endif %}">
+  <div class="wrap page-hero-inner">
+    <div>
+      {% if page.breadcrumb %}<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <span>{{ page.breadcrumb }}</span></nav>{% endif %}
+      {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
+      <h1>{{ page.h1 | default: page.title }}</h1>
+      {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+      <div class="btn-row">
+        {% capture wa %}Assalam o Alaikum, I found you on your website. I want to ask about {{ page.breadcrumb | default: 'your packages' }}.{% endcapture %}
+        <a class="btn btn-dark" href="https://wa.me/{{ site.business.whatsapp }}?text={{ wa | uri_escape }}" data-track="whatsapp_hero">WhatsApp for a quote</a>
+        <a class="btn btn-ghost" href="{{ '/packages/' | relative_url }}">See packages</a>
+      </div>
+    </div>
+    {% if page.hero_image %}
+    <figure class="arch-photo">
+      <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt }}" width="800" height="1000" fetchpriority="high">
+    </figure>
+    {% endif %}
+  </div>
+</section>
+<div class="wrap prose-wrap">
+  <article class="prose">
+    {{ content }}
+  </article>
+</div>

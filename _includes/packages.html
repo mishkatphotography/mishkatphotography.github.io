@@ -1,0 +1,20 @@
+<div class="arches">
+  {% for p in site.data.packages %}
+  <article class="arch{% if p.popular %} arch-popular{% endif %}">
+    {% if p.popular %}<span class="badge">Most booked</span>{% endif %}
+    <h3 class="arch-title">{{ p.name | upcase }}</h3>
+    <p class="arch-sub">Package</p>
+    <p class="arch-best">{{ p.best_for }}</p>
+    <ul class="ticks">{% for f in p.features %}<li>{{ f }}</li>{% endfor %}</ul>
+    <p class="arch-price">{{ p.price_display }}</p>
+    {% capture wa_msg %}Assalam o Alaikum, I am interested in the {{ p.name }} Package. My event date is: {% endcapture %}
+    <a class="btn btn-dark btn-block" href="https://wa.me/{{ site.business.whatsapp }}?text={{ wa_msg | uri_escape }}" data-track="package_{{ p.name | downcase }}">Book {{ p.name }}</a>
+  </article>
+  {% endfor %}
+</div>
+<div class="addons">
+  <h3 class="spaced-title">Additional services</h3>
+  <ul>
+    {% for a in site.data.addons %}<li><span>{{ a.name }}</span><span class="dots"></span><strong>{{ a.price }}</strong></li>{% endfor %}
+  </ul>
+</div>

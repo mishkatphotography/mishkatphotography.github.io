@@ -1,0 +1,15 @@
+---
+title: "Wedding Portfolio — Bahawalpur"
+description: "Portfolio of Mishkat Photography: barat, mehndi, walima, nikkah, pre-wedding and family photography in Bahawalpur."
+permalink: /portfolio/
+breadcrumb: "Portfolio"
+kicker: "Portfolio"
+h1: "Our Wedding Photography Portfolio"
+lead: "A selection of moments from weddings, couple shoots and family celebrations in Bahawalpur. For our newest work and reels, follow us on Instagram."
+---
+<!-- Photos come from _data/gallery.yml — add or reorder them there. -->
+<div class="gallery full">
+  {% for g in site.data.gallery %}<figure><img src="{{ '/assets/images/portfolio/' | append: g.file | relative_url }}" alt="{{ g.alt }}" width="900" height="1125" loading="lazy"><figcaption>{{ g.caption }}</figcaption></figure>
+  {% endfor %}
+</div>
+<p style="text-align:center;margin-top:2em"><a class="btn btn-dark" href="{{ site.business.instagram }}" rel="noopener">See more on Instagram</a></p>

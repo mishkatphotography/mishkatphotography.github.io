@@ -1,0 +1,48 @@
+---
+title: "Book a Photographer in Bahawalpur"
+description: "Book Mishkat Photography in Bahawalpur. WhatsApp or call 0312 7740953 to check your wedding date, or fill in the booking form."
+permalink: /contact/
+breadcrumb: "Contact"
+kicker: "Check your date"
+h1: "Book Your Photographer"
+lead: "Fill in the form and it opens WhatsApp with your details ready to send — or simply call us."
+---
+{% assign b = site.business %}
+<div class="contact-grid full">
+  <form id="booking-form" class="form" data-wa="{{ b.whatsapp }}">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone / WhatsApp<input name="phone" type="tel" required autocomplete="tel" placeholder="03xx xxxxxxx"></label>
+    <label>Event
+      <select name="event" required>
+        <option value="">Choose…</option>
+        <option>Barat</option><option>Walima</option><option>Mehndi / Mayun</option><option>Nikkah</option>
+        <option>Full wedding (multiple functions)</option><option>Pre-wedding / couple shoot</option>
+        <option>Engagement</option><option>Birthday / family event</option><option>Other</option>
+      </select>
+    </label>
+    <label>Event date<input name="date" type="date"></label>
+    <label>Venue / city<input name="venue" placeholder="e.g. marquee name, Bahawalpur"></label>
+    <label>Package
+      <select name="package">
+        <option value="">Not sure yet</option>
+        {% for p in site.data.packages %}<option>{{ p.name }} — {{ p.price_display }}</option>{% endfor %}
+      </select>
+    </label>
+    <label class="full">Anything else?<textarea name="message" rows="4" placeholder="Number of functions, timings, add-ons like drone or outdoor shoot…"></textarea></label>
+    <div class="full"><button class="btn btn-dark btn-block" type="submit">Send on WhatsApp</button></div>
+    <p class="note full">Your details are not stored on this website — they go straight into a WhatsApp message to us.</p>
+  </form>
+  <aside class="contact-card">
+    <p class="kicker">Mishkat Photography</p>
+    <h2>{{ b.phone_display }}</h2>
+    <p>Call or WhatsApp</p>
+    <div class="btn-row center">
+      <a class="btn btn-dark" href="tel:{{ b.phone_intl }}" data-track="call_contact">Call now</a>
+      <a class="btn btn-ghost" href="https://wa.me/{{ b.whatsapp }}" data-track="whatsapp_contact">WhatsApp</a>
+    </div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+    <p class="muted small">{% if b.street_address != "" %}{{ b.street_address }}<br>{% endif %}{{ b.city }}, {{ b.region }} {{ b.postal_code }}<br>{{ b.hours_display }}</p>
+    {% if b.google_maps_url != "" %}<p><a href="{{ b.google_maps_url }}" rel="noopener">Open in Google Maps</a></p>{% endif %}
+    <p><a href="{{ b.instagram }}" rel="noopener">@mishkat_photography</a></p>
+  </aside>
+</div>

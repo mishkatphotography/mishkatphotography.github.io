@@ -1,0 +1,108 @@
+# Portfolio photos (all show on the Portfolio page).
+# "home: false" keeps a photo out of the home page gallery (used for photos already shown higher on the home page).
+# To add a photo: upload it to assets/images/portfolio/ (about 900px wide, under 250 KB),
+# then add the lines below. Write the alt text as "what + where" — Google reads it.
+- file: couple-walking-haveli-courtyard.jpg
+  alt: "Bride glancing back as the couple walks hand in hand through a red-brick haveli courtyard"
+  caption: Barat
+- file: walima-couple-evening-portrait.jpg
+  alt: "Evening walima portrait of the couple under chandelier light"
+  caption: Walima
+- file: bride-lehenga-from-above.jpg
+  alt: "Bride seated on a stone floor with her gold lehenga spread around her, photographed from above"
+  caption: Bridal portraits
+- file: mehndi-bride-entry-bahawalpur.jpg
+  alt: "Bride's mehndi entry under a green dupatta with cousins carrying candle thaals"
+  caption: Mehndi
+- file: bride-dupatta-over-head-haveli.jpg
+  alt: "Bride lifting her dupatta over her head in an old haveli courtyard"
+  caption: Bridal portraits
+- file: nikkah-signing-bride-and-mother.jpg
+  alt: "Bride signing the nikkah nama with her mother beside her"
+  caption: Nikkah
+- file: bride-gold-lehenga-wooden-doorway.jpg
+  alt: "Bride in a gold lehenga leaning on a carved wooden door"
+  caption: Bridal portraits
+- file: cholistan-desert-couple-shoot.jpg
+  alt: "Couple dancing in the Cholistan desert near Bahawalpur during a pre-wedding shoot"
+  caption: Cholistan couple shoot
+- file: barat-couple-scalloped-arch.jpg
+  alt: "Bride and groom holding hands under a scalloped white arch at a heritage site"
+  caption: Barat
+- file: bride-palace-arches-portrait.jpg
+  alt: "Bride in a red lehenga framed by carved white palace arches"
+  caption: Barat
+- file: walima-couple-floral-stage.jpg
+  alt: "Walima couple standing in front of a floral stage under chandeliers"
+  caption: Walima
+- file: bride-heritage-courtyard-portrait.jpg
+  alt: "Bride in a blush lehenga in a heritage courtyard with marigolds"
+  caption: Bridal portraits
+- file: walima-couple-evening-walk.jpg
+  alt: "Walima couple walking hand in hand past marigolds at dusk"
+  caption: Walima
+- file: bridal-lehenga-twirl-portrait.jpg
+  alt: "Bride twirling in a gold lehenga before her walima"
+  caption: Bridal portraits
+- file: mehndi-bride-henna-hands.jpg
+  alt: "Laughing bride showing her henna hands at her mehndi under marigold garlands"
+  caption: Mehndi
+- file: barat-stage-entry-family.jpg
+  alt: "Bride and groom walking to the barat stage as family celebrates"
+  caption: Barat
+- file: barat-couple-garden-path-winter.jpg
+  alt: "Bride with a long red dupatta and groom on a misty garden path"
+  caption: Barat
+- file: bride-and-mother-nikkah-day.jpg
+  alt: "Bride and her mother sharing an emotional moment on the nikkah day"
+  caption: Family moments
+- file: bride-red-dupatta-misty-trees.jpg
+  alt: "Bride spreading her red dupatta among misty trees"
+  caption: Bridal portraits
+- file: engagement-couple-portrait-bahawalpur.jpg
+  alt: "Engagement portrait of a couple in front of floral décor and chandeliers"
+  caption: Engagement
+- file: bride-groom-hands-detail.jpg
+  alt: "Close-up of the bride's henna hands and the groom's hand on her red lehenga"
+  caption: Details
+- file: mehndi-entry-dupatta-cousins.jpg
+  alt: "Mehndi night entry with marigold garlands and fairy lights"
+  caption: Mehndi
+- file: couple-under-tree-palace-lawn.jpg
+  alt: "Couple under a large tree on a palace lawn on a foggy winter morning"
+  caption: Couple shoot
+- file: family-birthday-celebration-bahawalpur.jpg
+  alt: "Family portrait at a birthday celebration in a Bahawalpur garden, with balloons and fairy lights"
+  caption: Family session
+- file: bride-embracing-groom-from-behind.jpg
+  alt: "Bride's henna hands and bangles wrapped around the groom's turban and sherwani"
+  caption: Details
+- file: barat-couple-portrait-bahawalpur.jpg
+  alt: "Bride and groom sharing a quiet moment at their barat, Bahawalpur"
+  caption: Barat
+  home: false
+- file: haveli-couple-through-arch.jpg
+  alt: "Couple framed through an old haveli archway"
+  caption: Barat
+- file: bridal-portrait-heritage-doorway.jpg
+  alt: "Bridal portrait in a red lehenga at a carved wooden heritage doorway"
+  caption: Bridal portraits
+  home: false
+- file: haveli-couple-portrait-greenery.jpg
+  alt: "Couple portrait in a haveli courtyard framed by leaves"
+  caption: Barat
+- file: wedding-videographer-behind-the-scenes.jpg
+  alt: "Wedding videographer filming the couple with a gimbal at an outdoor function"
+  caption: Wedding films
+- file: pre-wedding-shoot-palace-bahawalpur.jpg
+  alt: "Couple walking hand in hand in front of a white palace in Bahawalpur"
+  caption: Pre-wedding
+  home: false
+- file: first-birthday-family-photography.jpg
+  alt: "Family cutting a cake at a first birthday celebration at home"
+  caption: First birthday
+  home: false
+- file: walima-couple-veil-portrait.jpg
+  alt: "Walima couple portrait under the bridal veil on a garden lawn"
+  caption: Walima
+  home: false

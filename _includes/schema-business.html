@@ -1,0 +1,41 @@
+{% assign b = site.business %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "{{ '/' | absolute_url }}#business",
+  "name": {{ b.name | jsonify }},
+  "alternateName": "Mishkat Photography Bahawalpur",
+  "description": {{ site.description | strip | jsonify }},
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ '/assets/images/logo.png' | absolute_url }}",
+  "image": "{{ '/assets/images/og-image.jpg' | absolute_url }}",
+  "telephone": {{ b.phone_intl | jsonify }},
+  {% if b.email != "" %}"email": {{ b.email | jsonify }},{% endif %}
+  "priceRange": {{ b.price_range | jsonify }},
+  "currenciesAccepted": "PKR",
+  "address": {
+    "@type": "PostalAddress",
+    {% if b.street_address != "" %}"streetAddress": {{ b.street_address | jsonify }},{% endif %}
+    "addressLocality": {{ b.city | jsonify }},
+    "addressRegion": {{ b.region | jsonify }},
+    "postalCode": {{ b.postal_code | jsonify }},
+    "addressCountry": {{ b.country | jsonify }}
+  },
+  {% if b.latitude != "" %}"geo": {"@type": "GeoCoordinates", "latitude": {{ b.latitude }}, "longitude": {{ b.longitude }}},{% endif %}
+  {% if b.google_maps_url != "" %}"hasMap": {{ b.google_maps_url | jsonify }},{% endif %}
+  "openingHours": {{ b.hours | jsonify }},
+  "areaServed": [{% for a in site.data.areas %}{"@type": "City", "name": {{ a | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+  "knowsAbout": ["Wedding photography", "Wedding videography", "Pre-wedding shoots", "Mehndi photography", "Barat photography", "Walima photography", "Family portraits", "Event photography"],
+  "sameAs": [{{ b.instagram | jsonify }}{% if b.facebook != "" %}, {{ b.facebook | jsonify }}{% endif %}{% if b.tiktok != "" %}, {{ b.tiktok | jsonify }}{% endif %}{% if b.youtube != "" %}, {{ b.youtube | jsonify }}{% endif %}],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Wedding photography packages",
+    "itemListElement": [{% for p in site.data.packages %}
+      {"@type": "Offer", "name": "{{ p.name }} Package", "price": "{{ p.price }}", "priceCurrency": "PKR",
+       "description": {{ p.features | join: ", " | jsonify }},
+       "itemOffered": {"@type": "Service", "name": "Wedding photography — {{ p.name }}"}}{% unless forloop.last %},{% endunless %}{% endfor %}
+    ]
+  }
+}
+</script>

@@ -1,0 +1,52 @@
+{% assign b = site.business %}
+<section class="cta-band">
+  <div class="wrap">
+    <p class="kicker">Wedding season books fast</p>
+    <h2>Tell us your date — we'll reply on WhatsApp</h2>
+    <div class="btn-row center">
+      <a class="btn btn-light" href="https://wa.me/{{ b.whatsapp }}?text={{ 'Assalam o Alaikum Mishkat Photography, I want to check availability for my event.' | uri_escape }}" data-track="whatsapp_cta">WhatsApp 0312 7740953</a>
+      <a class="btn btn-ghost-light" href="tel:{{ b.phone_intl }}" data-track="call_cta">Call now</a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand footer-brand"><span class="brand-word">MISHKAT</span><span class="brand-script">Photography</span></p>
+      <p class="muted">Wedding photographer &amp; videographer in {{ b.city }}, {{ b.region }}. Barat, mehndi, walima, nikkah, pre-wedding and family shoots.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul class="plain">
+        <li><a href="tel:{{ b.phone_intl }}">{{ b.phone_display }}</a> (call / WhatsApp)</li>
+        {% if b.email != "" %}<li><a href="mailto:{{ b.email }}">{{ b.email }}</a></li>{% endif %}
+        <li>{% if b.street_address != "" %}{{ b.street_address }}, {% endif %}{{ b.city }}, {{ b.region }} {{ b.postal_code }}</li>
+        <li>{{ b.hours_display }}</li>
+        {% if b.google_maps_url != "" %}<li><a href="{{ b.google_maps_url }}" rel="noopener">Find us on Google Maps</a></li>{% endif %}
+        <li><a href="{{ b.instagram }}" rel="noopener">Instagram @mishkat_photography</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Services</h3>
+      <ul class="plain">
+        <li><a href="{{ '/wedding-photographer-bahawalpur/' | relative_url }}">Wedding photography</a></li>
+        <li><a href="{{ '/pre-wedding-shoot-bahawalpur/' | relative_url }}">Pre-wedding &amp; couple shoots</a></li>
+        <li><a href="{{ '/wedding-videography-bahawalpur/' | relative_url }}">Wedding videography</a></li>
+        <li><a href="{{ '/event-photography-bahawalpur/' | relative_url }}">Event &amp; family photography</a></li>
+        <li><a href="{{ '/packages/' | relative_url }}">Packages &amp; prices</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Areas we cover</h3>
+      <p class="muted small">{{ site.data.areas | join: " · " }}</p>
+      <p><a href="{{ '/areas-we-serve/' | relative_url }}">All areas →</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© {{ 'now' | date: "%Y" }} {{ b.name }}, {{ b.city }}</span>
+    <span><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/blog/' | relative_url }}">Blog</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a></span>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/{{ b.whatsapp }}?text={{ 'Assalam o Alaikum, I want to ask about your photography packages.' | uri_escape }}" aria-label="Chat on WhatsApp" data-track="whatsapp_float">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>

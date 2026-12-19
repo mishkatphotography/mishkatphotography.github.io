@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting",
+ "headline":{{ page.title | jsonify }},
+ "description":{{ page.description | jsonify }},
+ "image":"{{ page.image | default: '/assets/images/og-image.jpg' | absolute_url }}",
+ "datePublished":"{{ page.date | date_to_xmlschema }}",
+ "dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+ "author":{"@type":"Person","name":{{ page.author | default: 'Mishkat' | jsonify }}},
+ "publisher":{"@id":"{{ '/' | absolute_url }}#business"},
+ "mainEntityOfPage":"{{ page.url | absolute_url }}"}
+</script>
+<article class="post">
+  <header class="post-head wrap narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/blog/' | relative_url }}">Blog</a></nav>
+    <p class="kicker">{{ page.category | default: 'Wedding guide' }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">By {{ page.author | default: 'Mishkat' }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  </header>
+  {% if page.image and page.image != '/assets/images/og-image.jpg' %}
+  <figure class="wrap post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}" width="1600" height="900"></figure>
+  {% endif %}
+  <div class="wrap narrow prose">
+    {{ content }}
+    <aside class="post-cta">
+      <p class="kicker">Planning a wedding in Bahawalpur?</p>
+      <p>Packages start at Rs 25,000. Send your date and venue on WhatsApp and we'll confirm availability the same day.</p>
+      <a class="btn btn-dark" href="https://wa.me/{{ site.business.whatsapp }}?text={{ 'Assalam o Alaikum, I read your blog and want to check my wedding date.' | uri_escape }}" data-track="whatsapp_blog">Check my date on WhatsApp</a>
+    </aside>
+  </div>
+  {% assign more = site.posts | where_exp: "p", "p.url != page.url" | slice: 0, 3 %}
+  {% if more.size > 0 %}
+  <section class="wrap related">
+    <h2 class="spaced-title">More from the blog</h2>
+    <div class="cards">{% for p in more %}{% include post-card.html post=p %}{% endfor %}</div>
+  </section>
+  {% endif %}
+</article>

@@ -1,0 +1,87 @@
+# =====================================================================
+#  MISHKAT PHOTOGRAPHY — site settings
+#  Edit the values below. After saving on GitHub, the site rebuilds
+#  automatically in 1–2 minutes.
+# =====================================================================
+
+title: "Mishkat Photography"
+tagline: "Wedding Photographer & Videographer in Bahawalpur"
+description: >-
+  Mishkat Photography is a wedding photographer and videographer in Bahawalpur.
+  Barat, mehndi, walima, nikkah, pre-wedding and family shoots. Packages from Rs 25,000.
+  Book on WhatsApp 0312 7740953.
+
+# ---- Website address --------------------------------------------------
+# If you use a custom domain (recommended), put it here, e.g. "https://mishkatphotography.com"
+# If you use the free GitHub address, put "https://YOUR-GITHUB-USERNAME.github.io"
+url: "https://mishkatphotography.github.io"   # change to your own domain once it is connected
+baseurl: ""            # leave empty for a custom domain or a <username>.github.io repo
+
+# ---- Business details (keep EXACTLY the same as Google Business Profile) ----
+business:
+  name: "Mishkat Photography"
+  phone_display: "0312 7740953"
+  phone_intl: "+923127740953"          # used for tel: links
+  whatsapp: "923127740953"             # wa.me number, no + and no spaces
+  email: ""                            # e.g. hello@mishkatphotography.com (optional)
+  street_address: ""                   # fill ONLY if you show your address on Google; leave "" for service-area business
+  city: "Bahawalpur"
+  region: "Punjab"
+  postal_code: "63100"
+  country: "PK"
+  latitude: ""                         # optional, e.g. 29.3956
+  longitude: ""                        # optional, e.g. 71.6836
+  hours: "Mo-Su 10:00-21:00"           # change to your real hours
+  hours_display: "Every day, 10 am – 9 pm (event days by booking)"
+  price_range: "Rs 25,000 – Rs 60,000"
+  google_maps_url: ""                  # paste your Google Business Profile share link here once it's live
+  google_review_url: ""                # paste your "Ask for reviews" link here once it's live
+  instagram: "https://www.instagram.com/mishkat_photography/"
+  facebook: ""
+  tiktok: ""
+  youtube: ""
+
+# ---- Analytics / verification (optional — paste IDs when you have them) ----
+google_analytics: ""                   # e.g. G-XXXXXXXXXX
+google_site_verification: ""           # Search Console HTML-tag code (content="...")
+
+# ---- SEO plugin settings ----------------------------------------------
+timezone: Asia/Karachi
+lang: en-PK
+locale: en_PK
+logo: /assets/images/logo.png
+social:
+  name: Mishkat Photography
+  links:
+    - https://www.instagram.com/mishkat_photography/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      image: /assets/images/og-image.jpg
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Mishkat
+      permalink: /blog/:title/
+
+# ---- Build settings (no need to change) --------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+exclude:
+  - README.md
+  - HOW-TO-ADD-A-BLOG-POST.md
+  - _templates
+  - Gemfile
+  - Gemfile.lock
+  - vendor

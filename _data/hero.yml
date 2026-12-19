@@ -1,0 +1,24 @@
+# Photos that fade in and out in the two home page frames (in order).
+# Paths are inside assets/images/. Add or remove lines to change the slideshow.
+big:
+  - file: hero.jpg
+    alt: "Bride and groom under the bridal veil at their walima — wedding photography by Mishkat Photography, Bahawalpur"
+  - file: portfolio/barat-couple-scalloped-arch.jpg
+    alt: "Bride and groom holding hands under a scalloped white arch in Bahawalpur"
+  - file: portfolio/couple-walking-haveli-courtyard.jpg
+    alt: "Couple walking hand in hand through a red-brick haveli courtyard"
+  - file: portfolio/walima-couple-evening-walk.jpg
+    alt: "Walima couple walking past marigolds at dusk"
+  - file: portfolio/haveli-couple-portrait-greenery.jpg
+    alt: "Couple portrait in a haveli courtyard framed by leaves"
+small:
+  - file: hero-2.jpg
+    alt: "Bridal portrait at a heritage doorway with mehndi and jewellery"
+  - file: portfolio/bride-gold-lehenga-wooden-doorway.jpg
+    alt: "Bride in a gold lehenga leaning on a carved wooden door"
+  - file: portfolio/mehndi-bride-henna-hands.jpg
+    alt: "Laughing bride showing her henna hands at her mehndi"
+  - file: portfolio/bride-dupatta-over-head-haveli.jpg
+    alt: "Bride lifting her dupatta over her head in a haveli courtyard"
+  - file: portfolio/bride-palace-arches-portrait.jpg
+    alt: "Bride in a red lehenga framed by carved palace arches"

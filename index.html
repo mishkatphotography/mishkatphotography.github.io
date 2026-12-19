@@ -1,0 +1,168 @@
+---
+layout: default
+title: "Photographer in Bahawalpur — Weddings & Events"
+description: "Wedding photographer & videographer in Bahawalpur for barat, mehndi, walima and nikkah. Packages from Rs 25,000. WhatsApp 0312 7740953."
+faq: true
+body_class: home
+---
+{% assign b = site.business %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="kicker">Bahawalpur · Weddings · Events · Portraits</p>
+      <h1>Wedding Photographer <span class="script"><span class="amp">&amp;</span> Videographer</span> in Bahawalpur</h1>
+      <p class="lead">Mishkat Photography captures your barat, mehndi, walima and nikkah the way you'll want to remember them — natural moments, timeless portraits and cinematic highlight films, by one calm, organised team.</p>
+      <div class="btn-row">
+        <a class="btn btn-dark" href="https://wa.me/{{ b.whatsapp }}?text={{ 'Assalam o Alaikum, I want to check availability for my wedding date.' | uri_escape }}" data-track="whatsapp_hero">Check your date on WhatsApp</a>
+        <a class="btn btn-ghost" href="#packages">View packages</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>Rs 25,000</strong><span>Packages from</span></div>
+        <div><strong>200</strong><span>Edited photos + RAW</span></div>
+        <div><strong>Photo + Film</strong><span>One team</span></div>
+      </div>
+    </div>
+    <div class="hero-photos reveal">
+      <figure class="arch-photo p1 fader" data-delay="0">{% for h in site.data.hero.big %}
+        <img src="{{ '/assets/images/' | append: h.file | relative_url }}" alt="{{ h.alt }}" width="1000" height="1250"{% if forloop.first %} class="is-on" fetchpriority="high"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
+      </figure>
+      <figure class="arch-photo p2 fader" data-delay="2500">{% for h in site.data.hero.small %}
+        <img src="{{ '/assets/images/' | append: h.file | relative_url }}" alt="{{ h.alt }}" width="640" height="800"{% if forloop.first %} class="is-on"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">What we photograph</p>
+      <h2>Every function, every feeling</h2>
+      <p class="muted">From the first dholki to the welcome home, we cover the whole Pakistani wedding story in Bahawalpur and across South Punjab.</p>
+    </div>
+    <div class="services">
+      <a class="service reveal" href="{{ '/wedding-photographer-bahawalpur/' | relative_url }}">
+        <figure class="arch-photo"><img src="{{ '/assets/images/wedding.jpg' | relative_url }}" alt="Barat photography in Bahawalpur — bride and groom in sehra and red bridal lehenga" width="800" height="1000" loading="lazy"></figure>
+        <h3>Wedding photography</h3><p>Barat, walima, nikkah, mehndi and mayun — candid and posed.</p><span class="more">Explore</span>
+      </a>
+      <a class="service reveal" href="{{ '/pre-wedding-shoot-bahawalpur/' | relative_url }}">
+        <figure class="arch-photo"><img src="{{ '/assets/images/prewedding.jpg' | relative_url }}" alt="Pre-wedding couple shoot in front of a white palace in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <h3>Pre-wedding &amp; couple</h3><p>Outdoor couple shoots at palaces, gardens and the desert.</p><span class="more">Explore</span>
+      </a>
+      <a class="service reveal" href="{{ '/wedding-videography-bahawalpur/' | relative_url }}">
+        <figure class="arch-photo"><img src="{{ '/assets/images/video.jpg' | relative_url }}" alt="Wedding videographer filming the couple on stage in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <h3>Wedding films</h3><p>2–3 minute highlights and 25–30 minute full event videos.</p><span class="more">Explore</span>
+      </a>
+      <a class="service reveal" href="{{ '/event-photography-bahawalpur/' | relative_url }}">
+        <figure class="arch-photo"><img src="{{ '/assets/images/events.jpg' | relative_url }}" alt="First birthday family celebration photographed in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <h3>Events &amp; family</h3><p>Engagements, birthdays, aqiqah, family portraits and more.</p><span class="more">Explore</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="packages">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Clear prices, no surprises</p>
+      <h2>Wedding photography packages in Bahawalpur</h2>
+      <div class="divider">♥</div>
+    </div>
+    {% include packages.html %}
+  </div>
+</section>
+
+<section class="block sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Why couples choose us</p>
+      <h2>Calm on the day. Beautiful for a lifetime.</h2>
+    </div>
+    <div class="why">
+      <div class="reveal"><span class="num">01</span><h3>A woman-led team</h3><p class="muted">Brides and families feel at ease during getting-ready, ladies' functions and family portraits.</p></div>
+      <div class="reveal"><span class="num">02</span><h3>Photo &amp; film together</h3><p class="muted">Photographers and videographer plan shots together, so nobody blocks anyone's moment.</p></div>
+      <div class="reveal"><span class="num">03</span><h3>Every photo is yours</h3><p class="muted">200 hand-edited pictures in every package, plus all remaining photos in RAW.</p></div>
+      <div class="reveal"><span class="num">04</span><h3>Transparent pricing</h3><p class="muted">Packages and add-ons are listed openly. What you book is what you pay.</p></div>
+      <div class="reveal"><span class="num">05</span><h3>Local locations</h3><p class="muted">We know Bahawalpur's palaces, gardens and desert backdrops for outdoor couple shoots.</p></div>
+      <div class="reveal"><span class="num">06</span><h3>Quick WhatsApp replies</h3><p class="muted">Ask about dates, packages or venues and get a clear answer — usually the same day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Recent work</p>
+      <h2>From our wedding diaries</h2>
+      <p class="muted">See daily work, reels and behind the scenes on <a href="{{ b.instagram }}" rel="noopener">Instagram @mishkat_photography</a>.</p>
+    </div>
+    <div class="gallery gallery-sm">
+      {% assign home_gallery = site.data.gallery | where_exp: "g", "g.home != false" %}{% for g in home_gallery limit:24 %}{% assign shape = forloop.index0 | modulo: 7 %}<figure class="reveal shape-{{ shape }}"><img src="{{ '/assets/images/portfolio/' | append: g.file | relative_url }}" alt="{{ g.alt }}" width="900" height="1125" loading="lazy"></figure>{% endfor %}
+    </div>
+    <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/portfolio/' | relative_url }}">See the full portfolio</a></div>
+  </div>
+</section>
+
+<section class="block ink">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">How booking works</p>
+      <h2>Four simple steps</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Send your date</h3><p>WhatsApp your event date, venue and the package you like.</p></li>
+      <li><h3>Confirm</h3><p>We check availability and lock your date with a small advance.</p></li>
+      <li><h3>Plan together</h3><p>A short call about timings, family portraits and must-have shots.</p></li>
+      <li><h3>Relive it</h3><p>Receive your edited photos, films and album.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="review-box reveal">
+      <p class="stars" aria-hidden="true">★★★★★</p>
+      <h2>Booked with us before?</h2>
+      <p class="muted">Your review helps other couples in Bahawalpur find us. It takes less than a minute.</p>
+      <div class="btn-row center">
+        {% if b.google_review_url != "" %}<a class="btn btn-dark" href="{{ b.google_review_url }}" rel="noopener">Leave a Google review</a>{% endif %}
+        <a class="btn btn-ghost" href="{{ b.instagram }}" rel="noopener">See client stories on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Areas we cover</p>
+      <h2>Bahawalpur &amp; all of South Punjab</h2>
+      <p class="muted">Based in Bahawalpur, we travel for weddings across the division and beyond.</p>
+    </div>
+    <ul class="chips">{% for a in site.data.areas %}<li>{{ a }}</li>{% endfor %}</ul>
+    <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/areas-we-serve/' | relative_url }}">Areas &amp; travel</a></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Questions</p>
+      <h2>Wedding photography FAQs</h2>
+    </div>
+    {% include faq.html %}
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="block sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">From the blog</p>
+      <h2>Wedding planning guides for Bahawalpur</h2>
+    </div>
+    <div class="cards">{% for p in site.posts limit:3 %}{% include post-card.html post=p %}{% endfor %}</div>
+    <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All articles</a></div>
+  </div>
+</section>
+{% endif %}

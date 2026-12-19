@@ -1,0 +1,8 @@
+<div class="faq">
+  {% for f in site.data.faqs %}
+  <details{% if forloop.first %} open{% endif %}>
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {% endfor %}
+</div>
