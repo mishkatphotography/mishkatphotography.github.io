@@ -277,7 +277,7 @@ section.block{padding:clamp(60px,8vw,110px) 0}
 /* Mobile readability & tap targets */
 @media (max-width:600px){
   .kicker{font-size:.8rem;letter-spacing:.22em}
-  .badge{font-size:.75rem}
+  .badge{font-size:.8rem}
   .arch-sub{font-size:.8rem}
   .card-meta{font-size:.8rem!important}
   .service .more{font-size:.85rem;padding:.4em 0}
@@ -286,6 +286,7 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .site-footer li{margin:0}
   .site-footer li a,.site-footer p a{display:inline-block;padding:9px 0;min-height:24px}
   .footer-base{font-size:.88rem}
+  .footer-base a{display:inline-block;padding:10px 6px}
   .prose table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.9rem}
   .prose th,.prose td{padding:.6em .65em;min-width:7.5em}
   .faq summary{padding-top:.9em;padding-bottom:.9em}
