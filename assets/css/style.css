@@ -68,9 +68,9 @@ p{margin:0 0 1em}
 /* ---------- home hero ---------- */
 .hero{padding:clamp(40px,7vw,90px) 0 clamp(50px,7vw,90px);overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
-.hero-title{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.12;letter-spacing:-.005em}
+.hero-title{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.18;overflow:visible;letter-spacing:-.005em}
 .hero-title>span{display:block}
-.hero-title .amp{font-family:var(--serif);font-style:italic;font-weight:400;color:#a8865a;margin-right:.1em}
+.hero-title .amp{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--ink);padding:0 .06em}
 .hero-stats{display:flex;gap:34px;margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--line);flex-wrap:wrap}
 .hero-stats strong{display:block;font-family:var(--serif);font-size:1.6rem;font-weight:500}
 .hero-stats span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
