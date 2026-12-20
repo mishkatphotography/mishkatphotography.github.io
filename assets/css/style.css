@@ -335,7 +335,7 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .swipe-hint{display:block;text-align:right;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:-10px 0 10px}
   .swipe-hint span{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
   @keyframes nudge{50%{transform:translateX(5px)}}
-  .services,.arches,.cards-home{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:14px;margin:0 -18px;padding:4px 18px 14px;scroll-padding-inline:18px;scrollbar-width:none;max-width:none}
+  .services,.arches,.cards-home{display:flex!important;grid-template-columns:none!important;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:14px;margin:0 -18px;padding:4px 18px 14px;scroll-padding-inline:18px;scrollbar-width:none;max-width:none}
   .services::-webkit-scrollbar,.arches::-webkit-scrollbar,.cards-home::-webkit-scrollbar{display:none}
   .services>*,.cards-home>*{flex:0 0 66%;scroll-snap-align:start}
   .service .arch-photo{aspect-ratio:4/5}
@@ -370,7 +370,7 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   /* gallery: fewer photos on phones */
   .gallery-sm{columns:2;column-gap:8px}
   .gallery-sm figure{margin-bottom:8px}
-  .gallery-sm figure:nth-child(n+13){display:none}
+  .gallery-sm figure:nth-child(n+21){display:none}
 
   .chips{gap:7px}
   .chips li{font-size:.8rem;padding:.35em .85em}

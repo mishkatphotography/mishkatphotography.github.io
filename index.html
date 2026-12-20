@@ -45,7 +45,6 @@ body_class: home
       <h2>Every function, every feeling</h2>
       <p class="muted">From the first dholki to the welcome home, we cover the whole Pakistani wedding story in Bahawalpur and across South Punjab.</p>
     </div>
-    <p class="swipe-hint" aria-hidden="true">Swipe <span>→</span></p>
     <div class="services">
       <a class="service reveal" href="{{ '/wedding-photographer-bahawalpur/' | relative_url }}">
         <figure class="arch-photo"><img src="{{ '/assets/images/wedding.jpg' | relative_url }}" {% include srcset.html src='/assets/images/wedding.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="Barat photography in Bahawalpur — bride and groom in sehra and red bridal lehenga" width="800" height="1000" loading="lazy"></figure>
@@ -103,7 +102,7 @@ body_class: home
       <p class="muted">See daily work, reels and behind the scenes on <a href="{{ b.instagram }}" rel="noopener">Instagram @mishkat_photography</a>.</p>
     </div>
     <div class="gallery gallery-sm">
-      {% assign home_gallery = site.data.gallery | where_exp: "g", "g.home != false" %}{% for g in home_gallery limit:24 %}{% assign shape = forloop.index0 | modulo: 7 %}<figure class="reveal shape-{{ shape }}">{% assign gsrc = '/assets/images/portfolio/' | append: g.file %}<img src="{{ gsrc | relative_url }}" {% include srcset.html src=gsrc w=900 sizes="(max-width:600px) 50vw, (max-width:960px) 33vw, 25vw" %} alt="{{ g.alt }}" width="900" height="1125" loading="lazy" decoding="async"></figure>{% endfor %}
+      {% assign home_gallery = site.data.gallery | where_exp: "g", "g.home != false" %}{% for g in home_gallery %}{% assign shape = forloop.index0 | modulo: 7 %}<figure class="reveal shape-{{ shape }}">{% assign gsrc = '/assets/images/portfolio/' | append: g.file %}<img src="{{ gsrc | relative_url }}" {% include srcset.html src=gsrc w=900 sizes="(max-width:600px) 50vw, (max-width:960px) 33vw, 25vw" %} alt="{{ g.alt }}" width="900" height="1125" loading="lazy" decoding="async"></figure>{% endfor %}
     </div>
     <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/portfolio/' | relative_url }}">See the full portfolio</a></div>
   </div>
@@ -167,7 +166,6 @@ body_class: home
       <p class="kicker">From the blog</p>
       <h2>Wedding planning guides for Bahawalpur</h2>
     </div>
-    <p class="swipe-hint" aria-hidden="true">Swipe <span>→</span></p>
     <div class="cards cards-home">{% for p in site.posts limit:6 %}{% include post-card.html post=p %}{% endfor %}</div>
     <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All articles</a></div>
   </div>
