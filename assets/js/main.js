@@ -95,3 +95,38 @@
   if (mq.matches) start();
   mq.addEventListener ? mq.addEventListener('change', function (e) { e.matches ? start() : (stop(), go(0, false), i = 0); }) : null;
 })();
+
+/* Mobile gallery: two balanced columns (each photo goes to the shorter column) */
+(function () {
+  var g = document.querySelector('.gallery-sm');
+  if (!g) return;
+  var mq = window.matchMedia('(max-width:600px)');
+  var figs = Array.prototype.slice.call(g.querySelectorAll('figure'));
+  var SHOW = 20;
+  function build() {
+    if (!mq.matches) return restore();
+    if (g.classList.contains('m-cols')) return;
+    var cols = [document.createElement('div'), document.createElement('div')];
+    cols.forEach(function (c) { c.className = 'm-col'; g.appendChild(c); });
+    g.classList.add('m-cols');
+    var h = [0, 0];
+    var shown = 0;
+    figs.forEach(function (f) {
+      // after SHOW photos, keep adding only while the two columns are still uneven
+      var done = shown >= SHOW && (Math.abs(h[0] - h[1]) < 60 || shown >= SHOW + 4);
+      if (done) { f.classList.add('m-hide'); cols[1].appendChild(f); return; }
+      var k = h[0] <= h[1] ? 0 : 1;
+      cols[k].appendChild(f);
+      h[k] = cols[k].offsetHeight;
+      shown++;
+    });
+  }
+  function restore() {
+    if (!g.classList.contains('m-cols')) return;
+    figs.forEach(function (f) { f.classList.remove('m-hide'); g.appendChild(f); });
+    Array.prototype.slice.call(g.querySelectorAll('.m-col')).forEach(function (c) { c.remove(); });
+    g.classList.remove('m-cols');
+  }
+  build();
+  if (mq.addEventListener) mq.addEventListener('change', build);
+})();
