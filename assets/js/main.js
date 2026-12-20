@@ -95,29 +95,3 @@
   if (mq.matches) start();
   mq.addEventListener ? mq.addEventListener('change', function (e) { e.matches ? start() : (stop(), go(0, false), i = 0); }) : null;
 })();
-
-/* Mobile: swipe rows slide sideways by themselves as the page scrolls down */
-(function () {
-  var mq = window.matchMedia('(max-width:600px)');
-  var rows = Array.prototype.slice.call(document.querySelectorAll('.services, .arches, .cards-home'));
-  if (!rows.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var ticking = false;
-  function update() {
-    ticking = false;
-    if (!mq.matches) return;
-    var vh = window.innerHeight;
-    rows.forEach(function (row) {
-      var max = row.scrollWidth - row.clientWidth;
-      if (max <= 0) return;
-      var r = row.getBoundingClientRect();
-      // first card stays until the row is well on screen; last card arrives before the row leaves
-      var start = vh * 0.55, end = vh * 0.3 - r.height;
-      var p = (start - r.top) / (start - end);
-      p = Math.max(0, Math.min(1, p));
-      row.scrollLeft = p * max;
-    });
-  }
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  window.addEventListener('resize', update);
-  update();
-})();

@@ -331,15 +331,17 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .hero-stats strong{font-size:1.05rem;white-space:nowrap}
   .hero-stats span{font-size:.66rem;letter-spacing:.08em;line-height:1.3;display:block;margin-top:3px}
 
-  /* swipe carousels */
-  .swipe-hint{display:block;text-align:right;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:-10px 0 10px}
-  .swipe-hint span{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
-  @keyframes nudge{50%{transform:translateX(5px)}}
-  .services,.arches,.cards-home{display:flex!important;grid-template-columns:none!important;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:14px;margin:0 -18px;padding:4px 18px 14px;scroll-padding-inline:18px;scrollbar-width:none;max-width:none}
-  .services::-webkit-scrollbar,.arches::-webkit-scrollbar,.cards-home::-webkit-scrollbar{display:none}
-  .services>*,.cards-home>*{flex:0 0 66%;scroll-snap-align:start}
+  /* stacked, compact cards (no sideways movement) */
+  .services{grid-template-columns:1fr 1fr!important;gap:14px 12px}
   .service .arch-photo{aspect-ratio:4/5}
-  .arches>*{flex:0 0 84%;scroll-snap-align:start}
+  .service h3{font-size:1rem;line-height:1.25}
+  .service .more{margin-top:.3em}
+  .arches{grid-template-columns:1fr!important;gap:18px;max-width:none}
+  .cards-home{grid-template-columns:1fr!important;gap:12px}
+  .cards-home .card{flex-direction:row;align-items:stretch}
+  .cards-home .card img{width:38%;aspect-ratio:auto;height:auto;min-height:118px;object-fit:cover;flex:0 0 38%}
+  .cards-home .card-body{padding:12px 14px}
+  .cards-home .card-body p:not(.card-meta){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .service .arch-photo{margin-bottom:12px}
   .service p{font-size:.88rem}
   .arches{align-items:flex-start}
