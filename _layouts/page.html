@@ -24,5 +24,6 @@ layout: default
 <div class="wrap prose-wrap">
   <article class="prose">
     {{ content }}
+{% if page.faqs %}<section class="page-faqs"><h2>{{ page.faq_title | default: "Questions people ask" }}</h2>{% include faq.html items=page.faqs %}</section>{% endif %}
   </article>
 </div>

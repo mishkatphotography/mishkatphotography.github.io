@@ -1,0 +1,30 @@
+---
+layout: null
+sitemap: false
+permalink: /llms.txt
+---
+# Mishkat Photography
+
+> Mishkat Photography is a woman-led wedding photography and videography studio in Bahawalpur, Punjab, Pakistan, run by Mishkat. It offers a female photographer for brides and ladies' functions, and covers weddings (dholki, mayun, mehndi, nikkah, barat, walima), pre-wedding and couple shoots, birthdays, aqiqah and family events across Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan.
+
+- Phone / WhatsApp: {{ site.business.phone_display }} (+92 312 7740953)
+- Website: {{ '/' | absolute_url }}
+- Instagram: {{ site.business.instagram }}
+- Hours: {{ site.business.hours_display }}
+- Packages: Basic Rs 25,000 (3 hours, 2 photographers, indoor couple & family shoot, 200 edited photos + all RAW); Standard Rs 40,000 (adds highlights film + full event video); Premium Rs 60,000 (adds 10-page coffee table album). Extra hour Rs 10,000. Travel outside Bahawalpur city at cost.
+- Delivery: edited photos usually within 2–3 weeks.
+
+## Main pages
+
+- [Wedding photographer in Bahawalpur]({{ '/wedding-photographer-bahawalpur/' | absolute_url }}): wedding photography for every function, 2 photographers per function.
+- [Female photographer in Bahawalpur]({{ '/female-photographer-bahawalpur/' | absolute_url }}): lady photographer for bridal getting-ready, ladies-only mehndi and dholki, purdah-observing families.
+- [Packages and prices]({{ '/packages/' | absolute_url }}): full price list and add-ons (drone, outdoor couple shoot, extra hours).
+- [Pre-wedding shoot]({{ '/pre-wedding-shoot-bahawalpur/' | absolute_url }}): couple shoots at palaces, Cholistan desert and gardens.
+- [Wedding videography]({{ '/wedding-videography-bahawalpur/' | absolute_url }}): highlight films, full event video, drone.
+- [Event & family photography]({{ '/event-photography-bahawalpur/' | absolute_url }}): birthdays, aqiqah, family portraits.
+- [Areas we serve]({{ '/areas-we-serve/' | absolute_url }})
+- [Questions & answers about photographers in Bahawalpur]({{ '/bahawalpur-photography-faq/' | absolute_url }})
+
+## Guides
+{% for p in site.posts %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}{% endfor %}

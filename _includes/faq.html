@@ -1,5 +1,5 @@
 <div class="faq">
-  {% for f in site.data.faqs %}
+  {% assign faq_list = include.items | default: site.data.faqs %}{% for f in faq_list %}
   <details{% if forloop.first %} open{% endif %}>
     <summary>{{ f.q }}</summary>
     <p>{{ f.a }}</p>

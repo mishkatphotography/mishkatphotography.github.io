@@ -4,6 +4,14 @@ description: "Planning a pre-wedding or couple shoot in Bahawalpur? Palaces, gar
 image: /assets/images/blog-locations.jpg
 image_alt: "Couple dancing in the Cholistan desert — pre-wedding shoot locations near Bahawalpur"
 category: "Couple shoots"
+faq_title: "Photoshoot locations in Bahawalpur — quick answers"
+faqs:
+  - q: "What are the best places for a photoshoot in Bahawalpur?"
+    a: "The most popular photoshoot spots in and around Bahawalpur are Noor Mahal, Darbar Mahal and the other Nawab-era palaces, the Cholistan desert near Derawar Fort, Lal Suhanra National Park, and the city's gardens and old gates. Mishkat Photography plans pre-wedding and couple shoots at these locations."
+  - q: "Do I need permission to do a photoshoot at Noor Mahal or other palaces?"
+    a: "Many heritage sites in Bahawalpur are managed by government, military or private bodies, and their rules on tickets, timings and professional photography change. Always confirm on the day — Mishkat Photography helps couples check before every shoot."
+  - q: "What is the best time for an outdoor photoshoot in Bahawalpur?"
+    a: "November to March, in the hour before sunset. In the Cholistan desert, early morning and golden hour give the softest light and coolest temperatures."
 ---
 
 Bahawalpur was once the capital of a princely state, and the city still carries that royal character — white palaces, grand gateways, mosques and green lawns — with the Cholistan desert right at its edge. For a couple shoot, that variety is a gift. Here are the backdrops we love most.

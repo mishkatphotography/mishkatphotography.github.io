@@ -1,4 +1,4 @@
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in site.data.faqs %}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% assign faq_list = page.faqs | default: site.data.faqs %}{% for f in faq_list %}
  {"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>

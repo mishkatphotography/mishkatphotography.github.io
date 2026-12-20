@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 {% feed_meta %}
 {% include schema-business.html %}
-{% if page.faq %}{% include schema-faq.html %}{% endif %}
+{% if page.faq or page.faqs %}{% include schema-faq.html %}{% endif %}
 {% if page.breadcrumb %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

@@ -8,6 +8,20 @@ h1: "Female Photographer in Bahawalpur"
 lead: "A woman behind the camera for brides, ladies' functions and family shoots — so you can relax, be yourself and get photographs that feel natural."
 hero_image: /assets/images/portfolio/bride-gold-lehenga-wooden-doorway.jpg
 hero_alt: "Bride photographed by a female photographer in Bahawalpur at a heritage doorway"
+faq_title: "Female photographer in Bahawalpur — questions people ask"
+faqs:
+  - q: "Who is the best female photographer in Bahawalpur?"
+    a: "Mishkat Photography is a woman-led wedding and event photography studio in Bahawalpur, led by Mishkat, a female photographer who covers bridal getting-ready, ladies-only mehndi and dholki, bridal portraits and family shoots. To compare any female photographer, look at a full wedding gallery, check Google reviews, and confirm a woman will photograph the bride's side."
+  - q: "Is there a lady photographer in Bahawalpur for weddings?"
+    a: "Yes. Mishkat Photography offers a lady photographer for weddings in Bahawalpur, including bridal getting-ready, mehndi, mayun, dholki, nikkah, barat and walima. Packages start at Rs 25,000 for 3 hours with 2 photographers."
+  - q: "Can I book an all-female photography team for a ladies-only function?"
+    a: "For ladies-only mehndi, dholki or bridal showers in Bahawalpur, tell Mishkat Photography when you book and an all-female team will be planned for that function."
+  - q: "Will a woman photograph the bride's getting-ready?"
+    a: "Yes — when you ask for it, Mishkat photographs the bridal getting-ready herself."
+  - q: "Do you post bridal photos online?"
+    a: "Photos are only shared with the family. Mishkat Photography never posts photos of a bride or guests online without the family's permission."
+  - q: "How much does a female photographer cost in Bahawalpur?"
+    a: "Mishkat Photography's packages are the same with a female photographer: Basic Rs 25,000 (3 hours, 2 photographers, 200 edited photos + RAW), Standard Rs 40,000 (adds highlights film and full video), Premium Rs 60,000 (adds a 10-page album)."
 ---
 
 Many brides and families in Bahawalpur prefer a **female photographer** — for the bridal getting-ready, for ladies-only mehndi and dholki, and for portraits where everyone should feel completely comfortable. Mishkat Photography is led by **Mishkat**, a lady photographer who knows how to make brides and their families feel at ease from the first minute.
@@ -47,17 +61,6 @@ See the full [packages and add-ons]({{ '/packages/' | relative_url }}).
 ## Areas we cover
 
 Bahawalpur city and nearby — Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan. [See all areas]({{ '/areas-we-serve/' | relative_url }}).
-
-## Questions about booking a female photographer
-
-**Is the photographer at the bride's getting-ready a woman?**
-Yes — when you ask for it, Mishkat photographs the bridal getting-ready herself.
-
-**Can the whole team be female for a ladies' function?**
-For ladies-only mehndi, dholki or bridal showers, tell us when you book and we will plan an all-female team for that function.
-
-**Do you edit photos privately?**
-Your photos are only shared with you. We never post photos of a bride or guests online without the family's permission.
 
 ## Book a female photographer in Bahawalpur
 
