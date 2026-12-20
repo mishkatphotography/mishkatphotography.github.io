@@ -334,10 +334,11 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .swipe-hint{display:block;text-align:right;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:-10px 0 10px}
   .swipe-hint span{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
   @keyframes nudge{50%{transform:translateX(5px)}}
-  .services,.arches,.cards-home{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:14px;margin:0 -18px;padding:4px 18px 14px;scrollbar-width:none;max-width:none}
+  .services,.arches,.cards-home{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:14px;margin:0 -18px;padding:4px 18px 14px;scroll-padding-inline:18px;scrollbar-width:none;max-width:none}
   .services::-webkit-scrollbar,.arches::-webkit-scrollbar,.cards-home::-webkit-scrollbar{display:none}
-  .services>*,.cards-home>*{flex:0 0 74%;scroll-snap-align:start}
-  .arches>*{flex:0 0 84%;scroll-snap-align:center}
+  .services>*,.cards-home>*{flex:0 0 66%;scroll-snap-align:start}
+  .service .arch-photo{aspect-ratio:4/5}
+  .arches>*{flex:0 0 84%;scroll-snap-align:start}
   .service .arch-photo{margin-bottom:12px}
   .service p{font-size:.88rem}
   .arch{padding:54px 20px 22px}
