@@ -109,16 +109,14 @@
     var cols = [document.createElement('div'), document.createElement('div')];
     cols.forEach(function (c) { c.className = 'm-col'; g.appendChild(c); });
     g.classList.add('m-cols');
-    var h = [0, 0];
-    var shown = 0;
-    figs.forEach(function (f) {
-      // after SHOW photos, keep adding only while the two columns are still uneven
-      var done = shown >= SHOW && (Math.abs(h[0] - h[1]) < 60 || shown >= SHOW + 4);
-      if (done) { f.classList.add('m-hide'); cols[1].appendChild(f); return; }
-      var k = h[0] <= h[1] ? 0 : 1;
-      cols[k].appendChild(f);
-      h[k] = cols[k].offsetHeight;
-      shown++;
+    // measure each photo at column width, then pick how many to show so both columns end level
+    figs.forEach(function (f) { cols[0].appendChild(f); });
+    var gap = 8, hs = figs.map(function (f) { return f.offsetHeight + gap; });
+    function sim(n) { var h = [0, 0], where = []; for (var i = 0; i < n; i++) { var k = h[0] <= h[1] ? 0 : 1; h[k] += hs[i]; where.push(k); } return { d: Math.abs(h[0] - h[1]), where: where }; }
+    var best = null, bestN = SHOW;
+    for (var n = Math.max(2, SHOW - 4); n <= Math.min(figs.length, SHOW + 4); n++) { var r = sim(n); if (!best || r.d < best.d - 1) { best = r; bestN = n; } }
+    figs.forEach(function (f, i) {
+      if (i < bestN) cols[best.where[i]].appendChild(f); else { f.classList.add('m-hide'); cols[1].appendChild(f); }
     });
   }
   function restore() {
