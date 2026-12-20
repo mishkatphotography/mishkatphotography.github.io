@@ -271,3 +271,5 @@ section.block{padding:clamp(60px,8vw,110px) 0}
 .fader img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
 .fader img.is-on{opacity:1}
 @media (prefers-reduced-motion:reduce){.fader img{transition:none}}
+@media (min-width:861px){.hero-grid{grid-template-columns:1.2fr .8fr}.hero-title{font-size:clamp(2.2rem,3.6vw,3.6rem)}.hero-title .l1{white-space:nowrap}}
+@media (max-width:860px){.hero-title{font-size:clamp(2rem,8.4vw,3.4rem)}}
