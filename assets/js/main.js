@@ -84,10 +84,10 @@
     i++;
     go(i, true);
     if (i === originals.length) {
-      setTimeout(function () { i = 0; go(0, false); }, 1050);
+      setTimeout(function () { i = 0; go(0, false); }, 750);
     }
   }
-  function start() { if (!timer) timer = setInterval(next, 3200); }
+  function start() { if (!timer) timer = setInterval(next, 2000); }
   function stop() { clearInterval(timer); timer = null; }
   track.addEventListener('touchstart', function () { paused = true; }, { passive: true });
   track.addEventListener('touchend', function () { setTimeout(function () { paused = false; }, 2500); }, { passive: true });
