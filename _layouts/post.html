@@ -20,7 +20,7 @@ layout: default
     <p class="post-meta">By {{ page.author | default: 'Mishkat' }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
   </header>
   {% if page.image and page.image != '/assets/images/og-image.jpg' %}
-  <figure class="wrap post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}" width="1600" height="900"></figure>
+  <figure class="wrap post-cover">{% if page.image contains 'portfolio/' %}{% assign iw = 900 %}{% assign iv = '480' %}{% else %}{% assign iw = 1600 %}{% assign iv = '480,960' %}{% endif %}<img src="{{ page.image | relative_url }}" {% include srcset.html src=page.image w=iw v=iv sizes="(max-width:1200px) 100vw, 1100px" %} alt="{{ page.image_alt | default: page.title }}" width="1600" height="900"></figure>
   {% endif %}
   <div class="wrap narrow prose">
     {{ content }}

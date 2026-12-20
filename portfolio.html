@@ -9,7 +9,7 @@ lead: "A selection of moments from weddings, couple shoots and family celebratio
 ---
 <!-- Photos come from _data/gallery.yml — add or reorder them there. -->
 <div class="gallery full">
-  {% for g in site.data.gallery %}<figure><img src="{{ '/assets/images/portfolio/' | append: g.file | relative_url }}" alt="{{ g.alt }}" width="900" height="1125" loading="lazy"><figcaption>{{ g.caption }}</figcaption></figure>
+  {% for g in site.data.gallery %}<figure>{% assign gsrc = '/assets/images/portfolio/' | append: g.file %}<img src="{{ gsrc | relative_url }}" {% include srcset.html src=gsrc w=900 sizes="(max-width:600px) 50vw, (max-width:960px) 33vw, 25vw" %} alt="{{ g.alt }}" width="900" height="1125" loading="lazy" decoding="async"><figcaption>{{ g.caption }}</figcaption></figure>
   {% endfor %}
 </div>
 <p style="text-align:center;margin-top:2em"><a class="btn btn-dark" href="{{ site.business.instagram }}" rel="noopener">See more on Instagram</a></p>

@@ -1,5 +1,5 @@
 <a class="card" href="{{ include.post.url | relative_url }}">
-  <img src="{{ include.post.image | default: '/assets/images/og-image.jpg' | relative_url }}" alt="{{ include.post.image_alt | default: include.post.title }}" width="800" height="560" loading="lazy">
+  {% assign csrc = include.post.image | default: '/assets/images/og-image.jpg' %}{% if csrc contains 'portfolio/' %}{% assign cw = 900 %}{% assign cv = '480' %}{% elsif csrc contains 'blog-' %}{% assign cw = 1600 %}{% assign cv = '480,960' %}{% else %}{% assign cw = 1200 %}{% assign cv = '' %}{% endif %}<img src="{{ csrc | relative_url }}" {% if cv != '' %}{% include srcset.html src=csrc w=cw v=cv sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" %}{% endif %} alt="{{ include.post.image_alt | default: include.post.title }}" width="800" height="560" loading="lazy" decoding="async">
   <div class="card-body">
     <p class="card-meta">{{ include.post.date | date: "%-d %b %Y" }}</p>
     <h3>{{ include.post.title }}</h3>

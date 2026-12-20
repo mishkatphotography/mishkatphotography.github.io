@@ -16,7 +16,7 @@ layout: default
     </div>
     {% if page.hero_image %}
     <figure class="arch-photo">
-      <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt }}" width="800" height="1000" fetchpriority="high">
+      {% if page.hero_image contains 'portfolio/' %}{% assign pw = 900 %}{% else %}{% assign pw = 800 %}{% endif %}<img src="{{ page.hero_image | relative_url }}" {% include srcset.html src=page.hero_image w=pw sizes="(max-width:860px) 90vw, 40vw" %} alt="{{ page.hero_alt }}" width="800" height="1000" fetchpriority="high">
     </figure>
     {% endif %}
   </div>

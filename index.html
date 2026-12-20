@@ -24,10 +24,10 @@ body_class: home
     </div>
     <div class="hero-photos reveal">
       <figure class="arch-photo p1 fader" data-delay="0">{% for h in site.data.hero.big %}
-        <img src="{{ '/assets/images/' | append: h.file | relative_url }}" alt="{{ h.alt }}" width="1000" height="1250"{% if forloop.first %} class="is-on" fetchpriority="high"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
+        {% assign hsrc = '/assets/images/' | append: h.file %}{% if h.file contains 'portfolio/' %}{% assign hw = 900 %}{% else %}{% assign hw = 1000 %}{% endif %}<img src="{{ hsrc | relative_url }}" {% include srcset.html src=hsrc w=hw sizes="(max-width:860px) 68vw, 34vw" %} alt="{{ h.alt }}" width="1000" height="1250"{% if forloop.first %} class="is-on" fetchpriority="high"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
       </figure>
       <figure class="arch-photo p2 fader" data-delay="2500">{% for h in site.data.hero.small %}
-        <img src="{{ '/assets/images/' | append: h.file | relative_url }}" alt="{{ h.alt }}" width="640" height="800"{% if forloop.first %} class="is-on"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
+        {% assign hsrc = '/assets/images/' | append: h.file %}{% if h.file contains 'portfolio/' %}{% assign hw = 900 %}{% else %}{% assign hw = 640 %}{% endif %}<img src="{{ hsrc | relative_url }}" {% include srcset.html src=hsrc w=hw sizes="(max-width:860px) 44vw, 22vw" %} alt="{{ h.alt }}" width="640" height="800"{% if forloop.first %} class="is-on"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}
       </figure>
     </div>
   </div>
@@ -42,19 +42,19 @@ body_class: home
     </div>
     <div class="services">
       <a class="service reveal" href="{{ '/wedding-photographer-bahawalpur/' | relative_url }}">
-        <figure class="arch-photo"><img src="{{ '/assets/images/wedding.jpg' | relative_url }}" alt="Barat photography in Bahawalpur — bride and groom in sehra and red bridal lehenga" width="800" height="1000" loading="lazy"></figure>
+        <figure class="arch-photo"><img src="{{ '/assets/images/wedding.jpg' | relative_url }}" {% include srcset.html src='/assets/images/wedding.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="Barat photography in Bahawalpur — bride and groom in sehra and red bridal lehenga" width="800" height="1000" loading="lazy"></figure>
         <h3>Wedding photography</h3><p>Barat, walima, nikkah, mehndi and mayun — candid and posed.</p><span class="more">Explore</span>
       </a>
       <a class="service reveal" href="{{ '/pre-wedding-shoot-bahawalpur/' | relative_url }}">
-        <figure class="arch-photo"><img src="{{ '/assets/images/prewedding.jpg' | relative_url }}" alt="Pre-wedding couple shoot in front of a white palace in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <figure class="arch-photo"><img src="{{ '/assets/images/prewedding.jpg' | relative_url }}" {% include srcset.html src='/assets/images/prewedding.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="Pre-wedding couple shoot in front of a white palace in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
         <h3>Pre-wedding &amp; couple</h3><p>Outdoor couple shoots at palaces, gardens and the desert.</p><span class="more">Explore</span>
       </a>
       <a class="service reveal" href="{{ '/wedding-videography-bahawalpur/' | relative_url }}">
-        <figure class="arch-photo"><img src="{{ '/assets/images/video.jpg' | relative_url }}" alt="Wedding videographer filming the couple on stage in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <figure class="arch-photo"><img src="{{ '/assets/images/video.jpg' | relative_url }}" {% include srcset.html src='/assets/images/video.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="Wedding videographer filming the couple on stage in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
         <h3>Wedding films</h3><p>2–3 minute highlights and 25–30 minute full event videos.</p><span class="more">Explore</span>
       </a>
       <a class="service reveal" href="{{ '/event-photography-bahawalpur/' | relative_url }}">
-        <figure class="arch-photo"><img src="{{ '/assets/images/events.jpg' | relative_url }}" alt="First birthday family celebration photographed in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
+        <figure class="arch-photo"><img src="{{ '/assets/images/events.jpg' | relative_url }}" {% include srcset.html src='/assets/images/events.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="First birthday family celebration photographed in Bahawalpur" width="800" height="1000" loading="lazy"></figure>
         <h3>Events &amp; family</h3><p>Engagements, birthdays, aqiqah, family portraits and more.</p><span class="more">Explore</span>
       </a>
     </div>
@@ -97,7 +97,7 @@ body_class: home
       <p class="muted">See daily work, reels and behind the scenes on <a href="{{ b.instagram }}" rel="noopener">Instagram @mishkat_photography</a>.</p>
     </div>
     <div class="gallery gallery-sm">
-      {% assign home_gallery = site.data.gallery | where_exp: "g", "g.home != false" %}{% for g in home_gallery limit:24 %}{% assign shape = forloop.index0 | modulo: 7 %}<figure class="reveal shape-{{ shape }}"><img src="{{ '/assets/images/portfolio/' | append: g.file | relative_url }}" alt="{{ g.alt }}" width="900" height="1125" loading="lazy"></figure>{% endfor %}
+      {% assign home_gallery = site.data.gallery | where_exp: "g", "g.home != false" %}{% for g in home_gallery limit:24 %}{% assign shape = forloop.index0 | modulo: 7 %}<figure class="reveal shape-{{ shape }}">{% assign gsrc = '/assets/images/portfolio/' | append: g.file %}<img src="{{ gsrc | relative_url }}" {% include srcset.html src=gsrc w=900 sizes="(max-width:600px) 50vw, (max-width:960px) 33vw, 25vw" %} alt="{{ g.alt }}" width="900" height="1125" loading="lazy" decoding="async"></figure>{% endfor %}
     </div>
     <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/portfolio/' | relative_url }}">See the full portfolio</a></div>
   </div>

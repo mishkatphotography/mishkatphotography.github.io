@@ -1,0 +1,4 @@
+{%- comment -%} Responsive image sources. Params: src (path to .jpg), w (original width), v (comma list of smaller widths that exist, default "480"), sizes {%- endcomment -%}
+{%- assign base = include.src | remove: '.jpg' -%}
+{%- assign vs = include.v | default: '480' | split: ',' -%}
+{%- if include.src contains '.jpg' -%} srcset="{% for v in vs %}{{ base | append: '-' | append: v | append: '.jpg' | relative_url }} {{ v }}w, {% endfor %}{{ include.src | relative_url }} {{ include.w }}w" sizes="{{ include.sizes | default: '100vw' }}"{%- endif -%}
