@@ -110,8 +110,8 @@
       var max = row.scrollWidth - row.clientWidth;
       if (max <= 0) return;
       var r = row.getBoundingClientRect();
-      // start moving when the row's top reaches 80% of the screen, finish when its bottom reaches 55%
-      var start = vh * 0.8, end = vh * 0.55 - r.height;
+      // first card stays until the row is well on screen; last card arrives before the row leaves
+      var start = vh * 0.55, end = vh * 0.3 - r.height;
       var p = (start - r.top) / (start - end);
       p = Math.max(0, Math.min(1, p));
       row.scrollLeft = p * max;
