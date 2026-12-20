@@ -1,9 +1,19 @@
 ---
-title: "Wedding Photography Prices in Bahawalpur"
-description: "How much does a wedding photographer cost in Bahawalpur? A clear guide to photo and video package prices, what's included, add-ons and how to compare quotes."
+title: "Wedding Photographer in Bahawalpur Price List"
+description: "Wedding photographer in Bahawalpur price guide: how much does a photographer cost in Bahawalpur? A clear guide to photo and video package prices, what's included, add-ons and how to compare quotes."
 image: /assets/images/blog-prices.jpg
 image_alt: "Walima couple portrait under the bridal veil — wedding photography prices in Bahawalpur"
 category: "Prices & planning"
+faq_title: "Photographer prices in Bahawalpur — quick answers"
+faqs:
+  - q: "What is the wedding photographer price in Bahawalpur?"
+    a: "At Mishkat Photography, wedding photography in Bahawalpur starts at Rs 25,000 for 3 hours with 2 photographers, an indoor couple and family shoot, 200 edited photos and all RAW files. Photo + video is Rs 40,000 and the Premium package with a 10-page album is Rs 60,000. Extra hours are Rs 10,000 each."
+  - q: "What is the photographer price in Bahawalpur for a single event?"
+    a: "For a single function such as a nikkah, mehndi, birthday or aqiqah, Mishkat Photography's Basic package is Rs 25,000 for 3 hours with 2 photographers and 200 edited photos plus RAW."
+  - q: "What is the female photographer price in Bahawalpur?"
+    a: "Booking a female photographer with Mishkat Photography costs the same as any package: Rs 25,000 (Basic), Rs 40,000 (Standard with video) or Rs 60,000 (Premium with album)."
+  - q: "Is travel extra for photographers outside Bahawalpur city?"
+    a: "Yes. Travel to venues outside Bahawalpur city, such as Ahmedpur East, Hasilpur, Lodhran or Rahim Yar Khan, is charged at cost."
 ---
 
 "How much is a wedding photographer in Bahawalpur?" is the first question almost every couple asks us. The honest answer: it depends on **hours, team size, video and printed albums**. Here is a simple breakdown so you can compare any quote with confidence.

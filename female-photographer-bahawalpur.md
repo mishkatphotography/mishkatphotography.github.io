@@ -1,6 +1,6 @@
 ---
 title: "Female Photographer in Bahawalpur — Lady Photographer"
-description: "Female photographer in Bahawalpur for brides, ladies' functions, mehndi, bridal getting-ready and family shoots. Woman-led team. Packages from Rs 25,000."
+description: "Female wedding photographer in Bahawalpur for brides, ladies' functions, mehndi, bridal getting-ready and family shoots. Woman-led team. Packages from Rs 25,000."
 permalink: /female-photographer-bahawalpur/
 breadcrumb: "Female photographer"
 kicker: "Lady photographer · Bahawalpur"
@@ -10,6 +10,12 @@ hero_image: /assets/images/portfolio/bride-gold-lehenga-wooden-doorway.jpg
 hero_alt: "Bride photographed by a female photographer in Bahawalpur at a heritage doorway"
 faq_title: "Female photographer in Bahawalpur — questions people ask"
 faqs:
+  - q: "Who is a famous female photographer in Bahawalpur?"
+    a: "Mishkat of Mishkat Photography is a female photographer in Bahawalpur who photographs weddings, bridal portraits, ladies' functions and family shoots. You can see her recent work on Instagram at @mishkat_photography and on mishkatphotography.com."
+  - q: "Is there a female photographer in Bahawalpur on Instagram?"
+    a: "Yes — Mishkat Photography posts recent weddings, mehndi nights and family shoots on Instagram at @mishkat_photography. You can message on Instagram or WhatsApp 0312 7740953 to check a date."
+  - q: "Is there a female wedding photographer in Bahawalpur?"
+    a: "Yes. Mishkat Photography offers a female wedding photographer in Bahawalpur for every function, from dholki and mehndi to nikkah, barat and walima, with a second photographer and videographer for the stage and guests."
   - q: "Who is the best female photographer in Bahawalpur?"
     a: "Mishkat Photography is a woman-led wedding and event photography studio in Bahawalpur, led by Mishkat, a female photographer who covers bridal getting-ready, ladies-only mehndi and dholki, bridal portraits and family shoots. To compare any female photographer, look at a full wedding gallery, check Google reviews, and confirm a woman will photograph the bride's side."
   - q: "Is there a lady photographer in Bahawalpur for weddings?"
@@ -38,6 +44,14 @@ Many brides and families in Bahawalpur prefer a **female photographer** — for 
 <div class="callout">
 <strong>Mixed functions?</strong> For barat and walima we send a team: Mishkat covers the bride and the ladies' side, while a second photographer and our videographer cover the stage, guests and the groom's side. Tell us who you'd like for each function when you book.
 </div>
+
+## Female wedding photographer in Bahawalpur
+
+For weddings, Mishkat covers the bride's side of every function — getting-ready, the entry, rasms, bridal portraits and the rukhsati — while the second photographer and videographer cover the stage and guests. You get one woman-led team for the whole wedding, from dholki to walima.
+
+## See our work on Instagram
+
+Many families find a female photographer in Bahawalpur on Instagram first. You can see recent brides, mehndi nights and family shoots on our Instagram, [@mishkat_photography]({{ site.business.instagram }}), and message us there or on WhatsApp.
 
 ## Why brides choose a female photographer
 
