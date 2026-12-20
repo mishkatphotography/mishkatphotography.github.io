@@ -9,12 +9,12 @@ body_class: home
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <p class="kicker">Bahawalpur photography studio · Weddings · Female photographer</p>
+      <p class="kicker">Bahawalpur photography studio<span class="d-only"> · Weddings · Female photographer</span></p>
       <h1 class="hero-title"><span class="l1">Wedding Photographer <span class="amp">&amp;</span></span> <span class="l2">Videographer</span> <span class="l3">in Bahawalpur</span></h1>
       <p class="lead">Mishkat Photography captures your barat, mehndi, walima and nikkah the way you'll want to remember them — natural moments, timeless portraits and cinematic highlight films, by one calm, organised team.</p>
       <div class="btn-row">
-        <a class="btn btn-dark" href="https://wa.me/{{ b.whatsapp }}?text={{ 'Assalam o Alaikum, I want to check availability for my wedding date.' | uri_escape }}" data-track="whatsapp_hero">Check your date on WhatsApp</a>
-        <a class="btn btn-ghost" href="#packages">View packages</a>
+        <a class="btn btn-dark" href="https://wa.me/{{ b.whatsapp }}?text={{ 'Assalam o Alaikum, I want to check availability for my wedding date.' | uri_escape }}" data-track="whatsapp_hero">Check<span class="d-only"> your</span> date<span class="d-only"> on WhatsApp</span></a>
+        <a class="btn btn-ghost" href="#packages"><span class="d-only">View </span>Packages</a>
       </div>
       <div class="hero-stats">
         <div><strong>Rs 25,000</strong><span>Packages from</span></div>
@@ -40,6 +40,7 @@ body_class: home
       <h2>Every function, every feeling</h2>
       <p class="muted">From the first dholki to the welcome home, we cover the whole Pakistani wedding story in Bahawalpur and across South Punjab.</p>
     </div>
+    <p class="swipe-hint" aria-hidden="true">Swipe <span>→</span></p>
     <div class="services">
       <a class="service reveal" href="{{ '/wedding-photographer-bahawalpur/' | relative_url }}">
         <figure class="arch-photo"><img src="{{ '/assets/images/wedding.jpg' | relative_url }}" {% include srcset.html src='/assets/images/wedding.jpg' w=800 sizes="(max-width:960px) 50vw, 25vw" %} alt="Barat photography in Bahawalpur — bride and groom in sehra and red bridal lehenga" width="800" height="1000" loading="lazy"></figure>
@@ -161,7 +162,8 @@ body_class: home
       <p class="kicker">From the blog</p>
       <h2>Wedding planning guides for Bahawalpur</h2>
     </div>
-    <div class="cards">{% for p in site.posts limit:3 %}{% include post-card.html post=p %}{% endfor %}</div>
+    <p class="swipe-hint" aria-hidden="true">Swipe <span>→</span></p>
+    <div class="cards cards-home">{% for p in site.posts limit:6 %}{% include post-card.html post=p %}{% endfor %}</div>
     <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All articles</a></div>
   </div>
 </section>
