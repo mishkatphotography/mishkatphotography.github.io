@@ -341,7 +341,10 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .arches>*{flex:0 0 84%;scroll-snap-align:start}
   .service .arch-photo{margin-bottom:12px}
   .service p{font-size:.88rem}
-  .arch{padding:54px 20px 22px}
+  .arches{align-items:flex-start}
+  .arch{padding:50px 20px 22px}
+  .arch .ticks{flex:0 0 auto;margin-bottom:18px}
+  .arch .ticks li{padding:.42em 0 .42em 1.8em}
   .arch-title{font-size:1.35rem}
   .arch-best{min-height:0;font-size:.88rem}
   .arch-price{font-size:1.6rem}
