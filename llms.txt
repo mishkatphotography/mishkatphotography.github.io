@@ -5,7 +5,7 @@ permalink: /llms.txt
 ---
 # Mishkat Photography
 
-> Mishkat Photography is a woman-led wedding photography and videography studio in Bahawalpur, Punjab, Pakistan, run by Mishkat. It offers a female photographer for brides and ladies' functions, and covers weddings (dholki, mayun, mehndi, nikkah, barat, walima), pre-wedding and couple shoots, birthdays, aqiqah and family events across Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan.
+> Mishkat Photography is a woman-led wedding photography and videography studio in Bahawalpur, Punjab, Pakistan, run by Mishkat. It offers a female photographer for brides and ladies' functions, and covers weddings (dholki, mayun, mehndi, nikkah, barat, walima), pre-wedding and couple shoots, birthdays, aqiqah and family events across Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Chishtian, Haroonabad, Bahawalnagar, Rahim Yar Khan, Khanpur, Sadiqabad, Lodhran, Multan, Vehari, Burewala, and for destination weddings Lahore, Islamabad, Rawalpindi and Murree.
 
 - Phone / WhatsApp: {{ site.business.phone_display }} (+92 312 7740953)
 - Website: {{ '/' | absolute_url }}

@@ -1,0 +1,16 @@
+# Every city we cover, grouped by region. Used on the Areas page and in the business schema.
+- name: "Bahawalpur district"
+  note: "Our home district: no long travel, easy same-day coverage."
+  cities: [Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Khairpur Tamewali, Uch Sharif]
+- name: "Bahawalnagar district"
+  note: "Weddings and events in Chishtian, Haroonabad, Bahawalnagar and the towns around them."
+  cities: [Bahawalnagar, Chishtian, Haroonabad, Fort Abbas, Minchinabad]
+- name: "Rahim Yar Khan district"
+  note: "Barat and walima coverage across Rahim Yar Khan district."
+  cities: [Rahim Yar Khan, Khanpur, Liaquatpur, Sadiqabad]
+- name: "Multan, Vehari & South Punjab"
+  note: "South Punjab weddings, mehndi and walima, with travel planned around your function timings."
+  cities: [Lodhran, Multan, Vehari, Burewala, Mailsi, Khanewal, Kahror Pakka, Muzaffargarh, Dera Ghazi Khan]
+- name: "Destination weddings & shoots"
+  note: "We travel for destination weddings and couple shoots. Travel and stay are planned with you in advance."
+  cities: [Lahore, Islamabad, Rawalpindi, Murree, Faisalabad]

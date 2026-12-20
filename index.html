@@ -139,7 +139,7 @@ body_class: home
       <h2>Bahawalpur &amp; all of South Punjab</h2>
       <p class="muted">Based in Bahawalpur, we travel for weddings across the division and beyond.</p>
     </div>
-    <ul class="chips">{% for a in site.data.areas %}<li>{{ a }}</li>{% endfor %}</ul>
+    <ul class="chips">{% for a in site.data.areas %}<li>{{ a }}</li>{% endfor %}<li><a href="{{ '/areas-we-serve/' | relative_url }}">+ 20 more cities</a></li></ul>
     <div class="btn-row center"><a class="btn btn-ghost" href="{{ '/areas-we-serve/' | relative_url }}">Areas &amp; travel</a></div>
   </div>
 </section>

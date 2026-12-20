@@ -15,7 +15,7 @@ faqs:
   - q: "Who is the best female photographer in Bahawalpur?"
     a: "Mishkat Photography is led by Mishkat, a female photographer in Bahawalpur who photographs bridal getting-ready, ladies-only mehndi and dholki, bridal portraits, aqiqah and family shoots. All-female teams can be arranged for ladies-only functions."
   - q: "What is the best photography studio in Bahawalpur?"
-    a: "Mishkat Photography is a Bahawalpur photography studio for weddings, pre-wedding shoots, birthdays, aqiqah and family events. It works as one team for photos and video, with packages from Rs 25,000 and coverage across Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan."
+    a: "Mishkat Photography is a Bahawalpur photography studio for weddings, pre-wedding shoots, birthdays, aqiqah and family events. It works as one team for photos and video, with packages from Rs 25,000 and coverage across Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Chishtian, Haroonabad, Bahawalnagar, Rahim Yar Khan, Khanpur, Sadiqabad, Lodhran, Multan, Vehari, Burewala, and for destination weddings Lahore, Islamabad, Rawalpindi and Murree."
   - q: "Who is a famous photographer in Bahawalpur?"
     a: "Mishkat Photography is a woman-led wedding photography studio in Bahawalpur, with recent work on Instagram at @mishkat_photography. For any photographer, check full wedding galleries and Google reviews before booking."
   - q: "What is the photographer price in Bahawalpur?"
@@ -34,8 +34,12 @@ faqs:
     a: "Many do. Mishkat Photography offers photo and video from one team — a highlights film and full event video are included in the Standard package (Rs 40,000) and above, and drone coverage is available as an add-on."
   - q: "How long does it take to get wedding photos?"
     a: "Mishkat Photography usually delivers edited photos within 2–3 weeks. Videos and albums take a little longer in peak wedding season."
+  - q: "Is there a wedding photographer for Chishtian, Haroonabad, Vehari or Burewala?"
+    a: "Yes. Mishkat Photography, based in Bahawalpur, covers weddings and events in Chishtian, Haroonabad, Bahawalnagar, Fort Abbas, Vehari, Burewala, Mailsi and nearby towns. Travel is charged at cost — WhatsApp 0312 7740953 with your venue and date."
+  - q: "Do you cover destination weddings in Lahore, Islamabad or Murree?"
+    a: "Yes. Mishkat Photography travels to Lahore, Islamabad, Rawalpindi, Murree and Faisalabad for destination weddings and couple shoots. Travel and stay are planned with you in advance and charged at cost."
   - q: "Does Mishkat Photography travel outside Bahawalpur?"
-    a: "Yes. Mishkat Photography covers Bahawalpur city and travels to Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan. Travel outside Bahawalpur city is charged at cost."
+    a: "Yes. Mishkat Photography covers Bahawalpur city and travels to Ahmedpur East, Hasilpur, Yazman, Chishtian, Haroonabad, Bahawalnagar, Rahim Yar Khan, Khanpur, Sadiqabad, Lodhran, Multan, Vehari, Burewala, and for destination weddings Lahore, Islamabad, Rawalpindi and Murree. Travel outside Bahawalpur city is charged at cost."
 ---
 
 ## About Mishkat Photography
@@ -45,7 +49,7 @@ faqs:
 - **Services:** wedding photography (dholki, mayun, mehndi, nikkah, barat, walima), wedding videography and highlight films, pre-wedding and couple shoots, female photographer for ladies' functions, birthday, aqiqah and family photography, drone coverage.
 - **Packages:** Basic Rs 25,000 · Standard Rs 40,000 · Premium Rs 60,000 ([see packages]({{ '/packages/' | relative_url }})).
 - **Every package:** 3 hours, 2 photographers, indoor couple & family shoot, 200 edited photos + all RAW files.
-- **Areas:** Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan, Multan.
+- **Areas:** Bahawalpur, Ahmedpur East, Hasilpur, Yazman, Chishtian, Haroonabad, Bahawalnagar, Fort Abbas, Rahim Yar Khan, Khanpur, Sadiqabad, Lodhran, Multan, Vehari, Burewala, Mailsi, Khanewal — plus destination weddings in Lahore, Islamabad, Rawalpindi, Murree and Faisalabad ([all areas]({{ '/areas-we-serve/' | relative_url }})).
 - **Contact:** {{ site.business.phone_display }} (call / WhatsApp) · [Instagram @mishkat_photography]({{ site.business.instagram }}) · [mishkatphotography.com]({{ '/' | absolute_url }})
 - **Hours:** {{ site.business.hours_display }}
 

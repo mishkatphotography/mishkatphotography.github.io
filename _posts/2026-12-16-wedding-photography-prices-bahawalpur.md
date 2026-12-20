@@ -13,7 +13,7 @@ faqs:
   - q: "What is the female photographer price in Bahawalpur?"
     a: "Booking a female photographer with Mishkat Photography costs the same as any package: Rs 25,000 (Basic), Rs 40,000 (Standard with video) or Rs 60,000 (Premium with album)."
   - q: "Is travel extra for photographers outside Bahawalpur city?"
-    a: "Yes. Travel to venues outside Bahawalpur city, such as Ahmedpur East, Hasilpur, Lodhran or Rahim Yar Khan, is charged at cost."
+    a: "Yes. Travel to venues outside Bahawalpur city, such as Ahmedpur East, Chishtian, Haroonabad, Vehari, Rahim Yar Khan, Multan, Lahore or Islamabad, is charged at cost."
 ---
 
 "How much is a wedding photographer in Bahawalpur?" is the first question almost every couple asks us. The honest answer: it depends on **hours, team size, video and printed albums**. Here is a simple breakdown so you can compare any quote with confidence.

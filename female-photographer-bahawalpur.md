@@ -74,7 +74,7 @@ See the full [packages and add-ons]({{ '/packages/' | relative_url }}).
 
 ## Areas we cover
 
-Bahawalpur city and nearby — Ahmedpur East, Hasilpur, Yazman, Lodhran, Bahawalnagar, Rahim Yar Khan and Multan. [See all areas]({{ '/areas-we-serve/' | relative_url }}).
+Bahawalpur city and nearby — Ahmedpur East, Hasilpur, Yazman, Chishtian, Haroonabad, Bahawalnagar, Rahim Yar Khan, Khanpur, Sadiqabad, Lodhran, Multan, Vehari, Burewala, and for destination weddings Lahore, Islamabad, Rawalpindi and Murree. [See all areas]({{ '/areas-we-serve/' | relative_url }}).
 
 ## Book a female photographer in Bahawalpur
 

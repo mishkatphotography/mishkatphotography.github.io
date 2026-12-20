@@ -1,11 +1,15 @@
-# Cities served — used on the Areas page, the footer and in the business schema.
+# Short list of main cities, used in the footer and the home page chips. Full list: _data/area_groups.yml
 - Bahawalpur
 - Ahmedpur East
 - Hasilpur
-- Yazman
-- Khairpur Tamewali
-- Uch Sharif
-- Lodhran
+- Chishtian
+- Haroonabad
 - Bahawalnagar
 - Rahim Yar Khan
+- Lodhran
 - Multan
+- Vehari
+- Burewala
+- Lahore
+- Islamabad
+- Murree
