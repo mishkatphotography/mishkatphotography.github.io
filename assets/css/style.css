@@ -294,9 +294,10 @@ section.block{padding:clamp(60px,8vw,110px) 0}
 }
 
 /* ===== Mobile redesign (phones) ===== */
-.swipe-hint,.m-bar{display:none}
+.swipe-hint,.m-bar,.m-only{display:none}
 @media (max-width:600px){
   .d-only{display:none}
+  .m-only{display:inline}
   body{font-size:16px;line-height:1.65}
   .wrap{width:min(100% - 36px, var(--max))}
   h2{font-size:1.6rem;line-height:1.2}

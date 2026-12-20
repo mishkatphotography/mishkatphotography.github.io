@@ -10,7 +10,7 @@ layout: default
       {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
       <div class="btn-row">
         {% capture wa %}Assalam o Alaikum, I found you on your website. I want to ask about {{ page.breadcrumb | default: 'your packages' }}.{% endcapture %}
-        <a class="btn btn-dark" href="https://wa.me/{{ site.business.whatsapp }}?text={{ wa | uri_escape }}" data-track="whatsapp_hero">WhatsApp for a quote</a>
+        <a class="btn btn-dark" href="https://wa.me/{{ site.business.whatsapp }}?text={{ wa | uri_escape }}" data-track="whatsapp_hero"><span class="d-only">WhatsApp for a quote</span><span class="m-only">Get a quote</span></a>
         <a class="btn btn-ghost" href="{{ '/packages/' | relative_url }}">See packages</a>
       </div>
     </div>
