@@ -114,7 +114,7 @@
     var gap = 8, hs = figs.map(function (f) { return f.offsetHeight + gap; });
     function sim(n) { var h = [0, 0], where = []; for (var i = 0; i < n; i++) { var k = h[0] <= h[1] ? 0 : 1; h[k] += hs[i]; where.push(k); } return { d: Math.abs(h[0] - h[1]), where: where }; }
     var best = null, bestN = SHOW;
-    for (var n = Math.max(2, SHOW - 4); n <= Math.min(figs.length, SHOW + 4); n++) { var r = sim(n); if (!best || r.d < best.d - 1) { best = r; bestN = n; } }
+    for (var n = Math.max(2, SHOW - 4); n <= Math.min(figs.length, SHOW + 6); n++) { var r = sim(n); var good = r.d <= 24; if (!best || (good && (best.d > 24 || n > bestN)) || (!good && best.d > 24 && r.d < best.d)) { best = r; bestN = n; } }
     figs.forEach(function (f, i) {
       if (i < bestN) cols[best.where[i]].appendChild(f); else { f.classList.add('m-hide'); cols[1].appendChild(f); }
     });
