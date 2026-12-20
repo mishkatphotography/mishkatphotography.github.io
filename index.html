@@ -22,6 +22,11 @@ body_class: home
         <div><strong>Photo + Film</strong><span>One team</span></div>
       </div>
     </div>
+    <div class="m-hero" aria-label="Recent wedding photos">
+      <div class="m-track">{% assign mh = site.data.hero.big | concat: site.data.hero.small %}{% for h in mh %}{% assign hsrc = '/assets/images/' | append: h.file %}{% if h.file contains 'portfolio/' %}{% assign hw = 900 %}{% elsif h.file == 'hero-2.jpg' %}{% assign hw = 640 %}{% else %}{% assign hw = 1000 %}{% endif %}
+        <figure class="arch-photo"><img src="{{ hsrc | relative_url }}" {% include srcset.html src=hsrc w=hw sizes="72vw" %} alt="{{ h.alt }}" width="800" height="1000"{% if forloop.index > 2 %} loading="lazy"{% endif %} decoding="async"></figure>{% endfor %}
+      </div>
+    </div>
     <div class="hero-photos reveal">
       <figure class="arch-photo p1 fader" data-delay="0">{% for h in site.data.hero.big %}
         {% assign hsrc = '/assets/images/' | append: h.file %}{% if h.file contains 'portfolio/' %}{% assign hw = 900 %}{% else %}{% assign hw = 1000 %}{% endif %}<img src="{{ hsrc | relative_url }}" {% include srcset.html src=hsrc w=hw sizes="(max-width:860px) 68vw, 34vw" %} alt="{{ h.alt }}" width="1000" height="1250"{% if forloop.first %} class="is-on" fetchpriority="high"{% else %} loading="lazy" aria-hidden="true"{% endif %}>{% endfor %}

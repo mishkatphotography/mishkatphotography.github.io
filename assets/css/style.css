@@ -294,7 +294,7 @@ section.block{padding:clamp(60px,8vw,110px) 0}
 }
 
 /* ===== Mobile redesign (phones) ===== */
-.swipe-hint,.m-bar,.m-only{display:none}
+.swipe-hint,.m-bar,.m-only,.m-hero{display:none}
 @media (max-width:600px){
   .d-only{display:none}
   .m-only{display:inline}
@@ -397,3 +397,14 @@ section.block{padding:clamp(60px,8vw,110px) 0}
   .m-bar .m-bar-wa{background:#1f9d55;border-color:#1f9d55;color:#fff}
   body{padding-bottom:72px}
 }
+
+/* Mobile hero: arches slide right to left */
+@media (max-width:600px){
+  .hero-photos{display:none}
+  .m-hero{display:block;order:-1;overflow:hidden;margin:0 -18px;padding:6px 0 4px}
+  .m-track{display:flex;gap:12px;padding-left:18px;will-change:transform;transition:transform 1s cubic-bezier(.65,0,.35,1)}
+  .m-track.no-anim{transition:none}
+  .m-track .arch-photo{flex:0 0 72%;aspect-ratio:4/5;box-shadow:0 18px 36px -22px rgba(0,0,0,.4)}
+  .m-track .arch-photo:nth-child(even){margin-top:28px;flex-basis:60%;aspect-ratio:3/4}
+}
+@media (max-width:600px) and (prefers-reduced-motion:reduce){.m-hero{overflow-x:auto}.m-track{transition:none}}
